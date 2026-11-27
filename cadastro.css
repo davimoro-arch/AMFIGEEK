@@ -1,0 +1,93 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: 0;
+}
+.logo{
+    margin-right: 15px;
+}
+.Cadastro{
+    font-size: 50px;
+    margin-bottom: 10px;
+    margin-left: 70px;
+    color: white;
+}
+form{
+display: flex;
+    flex-direction: column;
+margin-top: 10px;
+margin-left: 690px;
+}
+
+
+input{
+    width: 200px;
+    margin-top: 20px;
+    border: 60px;
+    border-radius: 15px;
+    background-color: white;
+}
+.Usuário{
+    width: 300px;
+    text-decoration: none;
+    font-size: 14px;
+    padding: 16px;
+}
+.Email{
+     width: 300px;
+    text-decoration: none;
+    font-size: 14px;
+    padding: 16px;
+
+
+}
+.Senha{
+     width: 300px;
+    text-decoration: none;
+    font-size: 14px;
+    padding: 16px;
+}
+.Endereço{
+     width: 300px;
+    text-decoration: none;
+    font-size: 14px;
+    padding: 16px;
+}
+.CEP{
+     width: 300px;
+    text-decoration: none;
+    font-size: 14px;
+    padding: 16px;
+}
+.bott{
+    border-radius: 100px;
+    margin-top: 30px;
+    margin-left: 100px;
+    padding: 10px;
+    font-size: 15px;
+    background-color: #ffffff;
+    width: 125px;
+}
+body{
+    background-image: url(imagens/Design\ sem\ nome\ \(1\).png);
+    background-size: cover;
+    height: max-content
+}
+.bott:hover{
+    color: white;
+    background-color: #6E0200;
+}
+.material-symbols-outlined {
+    width: 60px;
+    margin-left: 25px;
+    margin-top: 10px;
+    color: white;
+  font-variation-settings:
+  'FILL' 0,
+  'wght' 400,
+  'GRAD' 0,
+  'opsz' 24,
+}
+input::placeholder{
+    color: black;
+}

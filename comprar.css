@@ -1,0 +1,219 @@
+
+/* CABEÇALHO */
+
+.cabecalho {
+    background-color: #2C0042;
+    
+    text-align: center;
+}
+
+.topo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.cabeçario {
+    color: #ffffff;
+}
+
+.logotipo {
+    display: flex;
+    margin-left: 445px;
+    gap: 10px;
+    align-items: center;
+}
+
+.logos {
+    margin-left: 200px;
+}
+
+.material-symbols-outlined {
+    color: #440000;
+    font-size: 30px;
+    font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24;
+    background: transparent;
+}
+
+.menu {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.brancomenu1 {
+    color: #ffffff;
+    margin-left: 50px;
+    font-size: 10px;
+}
+
+.brancomenu {
+    color: #ffffff;
+    margin-left: 40px;
+    font-size: 10px;
+}
+
+.logotipo a {
+    text-decoration: none;
+}
+
+
+/* IMAGEM */
+
+.imagem {
+    margin-top: 70px;
+    margin-left: 200px;
+    display: flex;
+}
+
+.imagem img {
+    width: 500px;
+    height: 600px;
+}
+
+
+/* FUNDO */
+
+body {
+    background-color: black;
+}
+
+
+/* TÍTULOS */
+
+h2 {
+    color: white;
+    margin-left: 150px;
+}
+
+.linha {
+    width: 500px;
+    margin-left: 150px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+
+/* BOTÃO ADICIONAR À SACOLA */
+
+.letra {
+    width: 480px;
+    border: 1px solid #960100;
+    background-color: #960100;
+    border-radius: 30px;
+    margin-top: 60px;
+    text-align: center;
+    padding: 15px;
+}
+
+.letra:hover #sacola {
+    color: black !important;
+}
+
+.letra:hover {
+    color: black;
+    background-color: white;
+}
+
+#sacola {
+    color: white !important;
+    background: transparent !important;
+    margin-right: 20px;
+}
+
+
+/* CORAÇÃO DO PRODUTO */
+
+#coracao {
+    margin-left: 60px;
+    background: transparent !important;
+}
+
+
+/* LOGO */
+
+.logo {
+    background-color: #2C0042;
+}
+
+
+/* TAMANHOS */
+
+.tamanhos {
+    gap: 15px;
+    display: flex;
+    justify-content: center;
+}
+
+.tamanhosbaixo {
+    gap: 15px;
+    display: flex;
+    margin-left: 150px;
+    margin-top: 15px;
+}
+
+.tamanhos input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+}
+
+.tamanhosbaixo input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+}
+
+.tamanhosbaixo label {
+    padding: 15px 20px;
+    border: 1px solid white;
+    border-radius: 7px;
+    transition: 0.3s;
+    color: white;
+    background-color: #960100;
+}
+
+.tamanhos label {
+    padding: 15px 20px;
+    border: 1px solid white;
+    border-radius: 7px;
+    transition: 0.3s;
+    color: white;
+    background-color: #960100;
+}
+
+.tamanhosbaixo input:checked + label {
+    background-color: white;
+    color: black;
+    border-color: white;
+}
+
+.tamanhos input:checked + label {
+    background-color: white;
+    color: black;
+    border-color: white;
+}
+
+
+/* CORREÇÃO DOS ÍCONES DO CABEÇALHO */
+
+.cabecalho .material-symbols-outlined {
+    background: transparent !important;
+    color: #440000 !important;
+    margin-right: 20px;
+}
+
+
+/* CORREÇÃO DA SEGUNDA SACOLA */
+
+#sacola {
+    background: transparent !important;
+    color: white !important;
+}

@@ -1,0 +1,220 @@
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+}
+
+
+/* CABEÇALHO */
+
+.cabecalho {
+    background-color: #2C0042;
+    padding: 20px;
+    text-align: center;
+}
+
+.topo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.cabeçario {
+    color: #ffffff;
+}
+
+.logotipo {
+    display: flex;
+    margin-left: 445px;
+    gap: 10px;
+    align-items: center;
+}
+
+.logos {
+    margin-left: 200px;
+}
+
+.material-symbols-outlined {
+    color: #440000;
+    font-size: 30px;
+    background-color: transparent;
+
+    font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24;
+}
+
+.menu {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.brancomenu1 {
+    color: #ffffff;
+    margin-left: 50px;
+    font-size: 10px;
+}
+
+.brancomenu {
+    color: #ffffff;
+    margin-left: 40px;
+    font-size: 10px;
+}
+
+.logotipo a {
+    text-decoration: none;
+}
+
+
+/* IMAGEM E INFORMAÇÕES DO PRODUTO */
+
+.imagem {
+    margin-top: 70px;
+    margin-left: 200px;
+    display: flex;
+    gap: 20px;
+}
+
+.imagem img {
+    width: 500px;
+    height: 600px;
+}
+
+
+/* TÍTULOS */
+
+h2 {
+    color: white;
+    margin-left: 150px;
+}
+
+
+/* LINHAS */
+
+.linha {
+    width: 500px;
+    margin-left: 150px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+
+/* BOTÃO ADICIONAR À SACOLA */
+
+.letra {
+    width: 480px;
+    border: 1px solid #960100;
+    background-color: #960100;
+    border-radius: 30px;
+    margin-top: 60px;
+    text-align: center;
+    padding: 15px;
+}
+
+.letra:hover {
+    color: black;
+    background-color: white;
+}
+
+.letra:hover #sacola {
+    color: black;
+    background-color: white;
+}
+
+
+/* ÍCONE DA SACOLA DO BOTÃO */
+
+#sacola {
+    color: white;
+    background-color: transparent;
+    margin-right: 20px;
+}
+
+
+/* ÍCONE DE FAVORITO DO PRODUTO */
+
+#coracao {
+    margin-left: 60px;
+    background-color: transparent;
+}
+
+
+/* TAMANHOS */
+
+.tamanhos {
+    gap: 15px;
+    display: flex;
+    justify-content: center;
+}
+
+.tamanhosbaixo {
+    gap: 15px;
+    display: flex;
+    justify-content: center;
+    margin-left: 150px;
+    margin-top: 15px;
+}
+
+
+/* ESCONDER INPUTS DOS TAMANHOS */
+
+.tamanhos input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+}
+
+.tamanhosbaixo input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+}
+
+
+/* BOTÕES DOS TAMANHOS */
+
+.tamanhosbaixo label {
+    padding: 15px 20px;
+    border: 1px solid white;
+    border-radius: 7px;
+    transition: 0.3s;
+    color: white;
+    background-color: #960100;
+}
+
+.tamanhos label {
+    padding: 15px 20px;
+    border: 1px solid white;
+    border-radius: 7px;
+    transition: 0.3s;
+    color: white;
+    background-color: #960100;
+}
+
+
+/* TAMANHO SELECIONADO */
+
+.tamanhosbaixo input:checked + label {
+    background-color: white;
+    color: black;
+    border-color: white;
+}
+
+.tamanhos input:checked + label {
+    background-color: white;
+    color: black;
+    border-color: white;
+}

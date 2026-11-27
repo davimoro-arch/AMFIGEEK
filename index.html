@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>paginainicial</title>
+
+    <!-- Importação única do Material Symbols -->
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="index.js">
+    <link rel="stylesheet" href="iconesacola.js">
+</head>
+
+<body>
+    <header>
+        <button id="btn-abrir">Ver Sacola</button>
+<div id="overlay" class="overlay"></div>
+
+
+  <!-- Painel da Sacola -->
+  <section id="sacola" class="sacola">
+    <div class="sacola-header">
+      <button id="btn-fechar" class="btn-fechar"></button>
+      <h2>SUA SACOLA</h2>
+    </div>
+
+
+    <div class="sacola-body">
+      <!-- Ícone da sacola -->
+     <img src="imagens/icone sacola 2.png" alt="sacola">
+      <p>Sua sacola ainda está vazia</p>
+      <button class="btn-escolher">ESCOLHER PRODUTOS</button>
+    </div>
+  </section>
+
+
+
+        <section style="background-color: #2C0042; padding: 20px; text-align: center;">
+            <div class="topo">
+                <p class="cabeçario">Seja um franqueado</p>
+                <p class="cabeçario">Nossas lojas</p>
+                <p class="cabeçario"> <strong>FRETE GRÁTIS</strong> em todo Brasil* (consulte condições)</p>
+                <p class="cabeçario">Fale Conosco</p>
+                <p class="cabeçario">Meus pedidos</p>
+            </div>
+            <div class="logotipo">
+                <img src="1000114320__1_-removebg-preview.png" alt="Logo" style="height: 130px;">
+
+                <div class="logos">
+              <a href="login.html"> <span class="material-symbols-outlined">person</span> </a>
+                </div>
+                
+
+             <span class="material-symbols-outlined" >
+shopping_bag
+</span>
+
+                <span class="material-symbols-outlined">favorite</span>
+                
+            </div>
+
+            <div class="menu">
+                <p class="brancomenu1">CASA & DECOR</p>
+                <p class="brancomenu">ACESSÓRIOS</p>
+                <p class="brancomenu">ANIMES</p>
+                <p class="brancomenu">HERÓIS</p>
+                <p class="brancomenu">SÉRIES E FILMES</p>
+                <p class="brancomenu">ANIMAÇÕES E PERSONAGENS</p>
+                <p class="brancomenu">MÚSICA</p>
+                <p class="brancomenu">ANFI OFERTAS</p>
+                <p class="brancomenu">MINHA CONTA</p>
+
+            </div>
+        </section>
+    </header>
+    <main>
+
+        
+  <div id="imagemdestaque">
+    <img id="banner-img" class="banner-img" src="Moda Geek em Preto e Vermelho.png" alt="Banner">
+  </div>
+
+  
+        <div class="imagens">
+            <img class="img2" src="supergil.jpg" alt="Imagem 2">
+            <img class="img3" src="Camiseta Star Wars em destaque.png" alt="Imagem 3">    
+        </div>
+
+        </div>
+        <div class="imagens">
+            <img class="img5" src="god of war.jpg" alt="Imagem 2">
+            <img class="img4" src="bob.jpg" alt="Imagem 3">
+        </div>
+
+        <div class="titulo">
+            <h1>NOSSOS LANÇAMENTOS</h1>
+        </div>
+        <p class="texto">Lançamentos que todo fã vai querer!</p>
+
+        <div class="sequencia">
+            <button class="botao-anterior" onclick="anterior()"> < </button>
+        
+
+                    <img class="img-" src="download (43).jpg" alt="Imagem 1">
+                    <img class="img-" src="Disney Shirts for Men _ Fun Disney T-Shirts___.jpg" alt="Imagem 2">
+                    <img class="img-" src="gengar.jpg" alt="Imagem 3">
+                    <img class="img-" src="Pac-Man Official Pacman Video Game Shirt - Namco Atari Official T-Shirt _ Amazon_com.jpg" alt="Imagem 4">
+                    <img class="img-" src="Pokemon Men's Snorlax Not Today T-Shirt, Dark Heather, Small.jpg" alt="Imagem 5">
+
+
+                    <button class="botao-proximo" onclick="proximo()">></button>
+        </div>
+
+        <div class="container-colecao">
+  <a href="vestuarioR.html">
+    <button class="colecao-btn">CONFIRA A COLEÇÃO COMPLETA</button>
+  </a>
+</div>
+
+
+        <div class="titulo">
+            <h1>Navegue por licença</h1>
+        </div>
+
+        <div class="sequencia2">
+            <button class="botao-anterior" onclick="anterior()"> < </button>
+
+                    <img class="img-" src="ca1.jpg" alt="Imagem 1">
+                    <img class="img-" src="ca2.jpg" alt="Imagem 2">
+                    <img class="img-" src="ca3.jpg" alt="Imagem 3">
+                    <img class="img-" src="ca4.jpg" alt="Imagem 4">
+                    <img class="img-" src="ca5.jpg" alt="Imagem 5">
+
+
+                    <button class="botao-proximo" onclick="proximo()"> > </button>
+        </div>
+
+        <div class="imagens2">
+            <img class="img21" src="fachada.jfif" alt="Imagem 2">
+            <img class="img31" src="nossas.jpg" alt="Imagem 3">
+        </div>
+
+        <div class="utencilios">
+            <img class="imgutencilios" src="ca6.jpg" alt="Imagem 1">
+            <img class="imgutencilios" src="ca7.jpg" alt="Imagem 2">
+            <img class="imgutencilios" src="cac.jpg" alt="Imagem 3">
+            <img class="imgutencilios" src="cac1.jpg" alt="Imagem 4">
+        </div>
+
+        <div class="botoes2">
+            <h2 class="acessorios">CAMISETAS</h2>
+            <h2 class="acessorios">CASA E DECOR</h2>
+            <h2 class="acessorios">INVERNO</h2>
+            <h2 class="acessorios">MEIAS</h2>
+        </div>
+
+        <div class="titulo">
+            <h1>MAGIA DISNEY</h1>
+        </div>
+
+        <div class="sequencia">
+            <button class="botao-anterior" onclick="anterior()"> < </button>
+
+                    <img class="img-" src="Close Icon.jpg" alt="Imagem 1">
+                    <img class="img-" src="download (42).jpg" alt="Imagem 2">
+                    <img class="img-" src="Disney© Donald Duck Tee for Boys.jpg" alt="Imagem 3">
+                    <img class="img-" src="Disney Cinderella Star Silhouette Juniors T-Shirt (X-Small, Silhouette).jpg" alt="Imagem 4">
+                    <img class="img-" src="dumbo.jpg" alt="Imagem 5">
+
+
+                    <button class="botao-proximo" onclick="proximo()">></button>
+        </div>
+
+         <div class="container-colecao">
+  <a href="vestuario.html">
+    <button class="colecao-btn">CONFIRA A COLEÇÃO COMPLETA</button>
+  </a>
+</div>
+         
+    </main>
+
+<div class="preto"></div>
+
+    <footer>
+        <section class="rodape">
+
+            <div class="rodape1">
+                <h2>RECEBA NOSSAS</h2>
+                <h1 class="novidades"><strong>NOVIDADES</strong></h1>
+            </div>
+
+            <div class="txt">
+                <h4 class="txtroda">Fique por dentro dos últimos</h4>
+                <h4 class="txtroda2"> lançamentos do mundo Geek!</h4>
+            </div>
+
+            
+
+                <input class="nome_login" type="text" placeholder="Nome">
+                <input class="nome_login2" type="text" placeholder="Digite seu e-mail">
+                <input class="enviar" type="submit" value="ENVIAR">
+
+
+        </section>
+<div class="preto"></div>
+
+<section class="rodape2">
+<div class="botoesrodape">
+
+    <div class="coluna">
+                <button class="botoesrodapeP"><h3>ANIMES</h3></button>
+                <button class="botoesrodape"><h3>ONE PIECE</h3></button>
+                <button class="botoesrodape"><h3>JUJUTSU KAISEN</h3></button>
+                <button class="botoesrodape"><h3>DEMON SLAYER</h3></button>
+                <button class="botoesrodape"><h3>FRIEREN</h3></button>
+                <button class="botoesrodape"><h3>NARUTO</h3></button>
+    </div>
+
+    <div class="coluna">
+                <button class="botoesrodapeP"><h3>HERÓIS</h3></button>
+                <button class="botoesrodape"><h3>MARVEL</h3></button>
+                <button class="botoesrodape"><h3>HOMEM ARANHA</h3></button>
+                <button class="botoesrodape"><h3>DC COMICS</h3></button>
+                <button class="botoesrodape"><h3>BATMAN</h3></button>
+    </div>
+
+    <div class="coluna">
+                <button class="botoesrodapeP"><h3>SERIES E FILMES</h3></button>
+                <button class="botoesrodape"><h3>HARRY POTTER</h3></button>
+                <button class="botoesrodape"><h3>STAR WARS</h3></button>
+                <button class="botoesrodape"><h3>HORROR</h3></button>
+                <button class="botoesrodape"><h3>SENHOR DOS ANÉIS</h3></button>
+                <button class="botoesrodape"><h3>STRANGER THINGS</h3></button>
+</div>
+
+<div class="coluna">
+                <button class="botoesrodapeP"><h3>ANIMAÇÕES E PERSONAGENS</h3></button>
+                <button class="botoesrodape"><h3>DISNEY</h3></button>
+                <button class="botoesrodape"><h3>STITCH</h3></button>
+                <button class="botoesrodape"><h3>CARTOON NETWORK</h3></button>
+                <button class="botoesrodape"><h3>BOB ESPONJA</h3></button>
+                <button class="botoesrodape"><h3>HELLO KITTY</h3></button>
+
+            </div>
+</div>
+        </section>
+
+        <section class="rodape3">
+            
+        <div class="coluna">
+             
+
+            <img class="imgrodape" src="Gemini_Generated_Image_nuyez3nuyez3nuye-removebg-preview.png" alt="Logo">
+
+            <div class="redes">
+            <img src="images-removebg-preview (2).png" alt="">
+            <img src="images__2_-removebg-preview.png" alt="">
+            <img src="images (1).png" alt="">
+
+            </div>
+
+            </div>
+
+        
+
+            <div class="coluna">
+             <h2 class="Vermelho">INSTITUCIONAL</h2>
+            <h3 class="branco">QUEM SOMOS</h3>
+            <h3 class="branco">POLITICA DE PRIVACIDADE</h3>
+
+</div>
+
+<div class="coluna">
+             <h2 class="Vermelho">MINHA CONTA</h2>
+            <h3 class="branco">MINHA CONTA</h3>
+            <h3 class="branco">ACOMPANHAR PEDIDOS</h3>
+            <h3 class="branco">MEUS ENDEREÇOS</h3>
+            
+
+</div>
+
+<div class="coluna">
+             <h2 class="Vermelho">AJUDA</h2>
+            <h3 class="branco">FALE CONOSCO</h3>
+            <h3 class="branco">TROCAS E DEVOLUÇÕES</h3>
+            <h3 class="branco">POLITICA DE FRETE GRATIS</h3>
+
+</div>
+            </section>
+
+            
+
+            <section class="rodape4">
+
+                <div class="preto"> </div>
+
+                <h5 class="baixe">Baixe nosso app</h5>
+                
+           
+            <img class="apps" src="Captura de tela 2026-10-23 083810.png" alt="">
+            <img class="apps2" src="Captura de tela 2026-10-23 083919.png" alt="">
+
+<div class="preto"> </div>
+<div class="nomes">
+           <h4 class="branco">Forma de pagamento</h4>
+           <h4 class="certificado">Certificados de Segurança</h4>
+           </div>
+
+           <div class="pagamento">
+            <div class="coluna"> 
+           <button class="pagar"><img class="pagar" src="am-removebg-preview.png" alt=""></button>
+           <br>
+           <button class="pagar"><img class="pagar" src="codigo barra.png" alt=""></button>
+</div>
+
+<div class="coluna">
+           <button class="pagar"><img class="pagar" src="download (5).png" alt=""></button>
+           <br>
+           <button class="pagar"><img class="pagar" src="maseercard-removebg-preview.png" alt=""></button>
+           </div>
+
+           <div class="coluna">
+           <button class="pagar"><img class="pagar" src="pic_pay-removebg-preview.png" alt=""></button>
+           <br>
+           <button class="pagar"><img class="pagar" src="pix-removebg-preview.png" alt=""></button>
+           </div>
+
+           <button class="pagar"><img class="pagar" src="visa-removebg-preview.png" alt=""></button>
+
+
+           
+           
+<img class="segunrança"  src="seg1.png" alt="">
+<img class="segunrança2"  src="seg2.png" alt="">
+<img class="segunrança2"  src="seg3.png" alt="">
+<img class="segunrança2"  src="seg4.png" alt="">
+ </div>
+<div class="preto">
+
+</div>
+
+ <h5 class="branco1">© ANFI GEEK . Todos os direitos reservados | CNPJ: 01.424.397.0005-35</h5>
+ <h5 class="branco2">Rod SP 255 KM 169, LOTE GLEBA A5 E B, ÁREA RURAL DE BARRA BONITA | BARRA BONITA - SP | CEP 17349-899</h5> 
+            </section>
+
+    </footer>
+
+ <script src="index.js">
+    </script>
+<script src="iconesacola.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,242 @@
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #000000;
+}
+
+
+/* CABEÇALHO */
+
+.cabecalho {
+    background-color: #2C0042;
+    padding: 20px;
+    text-align: center;
+}
+
+.topo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.cabeçario {
+    color: #ffffff;
+}
+
+.logotipo {
+    display: flex;
+    margin-left: 445px;
+    gap: 10px;
+    align-items: center;
+}
+
+.logos {
+    margin-left: 200px;
+}
+
+.material-symbols-outlined {
+    color: #440000;
+    font-size: 30px;
+    font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24;
+}
+
+.menu {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.brancomenu1 {
+    color: #ffffff;
+    margin-left: 50px;
+    font-size: 10px;
+}
+
+.brancomenu {
+    color: #ffffff;
+    margin-left: 40px;
+    font-size: 10px;
+}
+
+.logotipo a {
+    text-decoration: none;
+}
+
+
+/* IMAGENS DOS PRODUTOS */
+
+.imagens {
+    display: flex;
+    margin-top: 70px;
+    gap: 20px;
+    margin-left: 20px;
+    justify-content: space-around;
+}
+
+.imagens img {
+    width: 350px;
+    height: 450px;
+    border-radius: 15px;
+    object-fit: cover;
+}
+
+
+/* NOMES DOS PRODUTOS */
+
+.nomes4 {
+    color: white;
+    display: flex;
+    margin-left: 120px;
+    gap: 180px;
+}
+
+.name {
+    color: white;
+    display: flex;
+    margin-left: 5px;
+}
+
+.name2 {
+    color: white;
+    display: flex;
+    margin-left: 75px;
+}
+
+.name3 {
+    color: white;
+    display: flex;
+    margin-left: 120px;
+}
+
+.name4 {
+    color: white;
+    display: flex;
+    margin-left: 115px;
+}
+
+.nomes1 {
+    color: white;
+    display: flex;
+    margin-left: 120px;
+    gap: 170px;
+}
+
+.nomes2 {
+    color: white;
+    display: flex;
+    margin-left: 125px;
+    gap: 180px;
+}
+
+.nomes3 {
+    color: white;
+    display: flex;
+    margin-left: 110px;
+    gap: 180px;
+}
+
+.names2 {
+    color: white;
+    display: flex;
+    margin-left: 85px;
+}
+
+.names3 {
+    color: white;
+    display: flex;
+    margin-left: 90px;
+}
+
+.names4 {
+    color: white;
+    display: flex;
+    margin-left: 90px;
+}
+
+.naming {
+    color: white;
+    display: flex;
+    margin-left: 25px;
+}
+
+.naming2 {
+    color: white;
+    display: flex;
+    margin-left: 112px;
+}
+
+.naming3 {
+    color: white;
+    display: flex;
+    margin-left: 125px;
+}
+
+.naming4 {
+    color: white;
+    display: flex;
+    margin-left: 95px;
+}
+
+.n2 {
+    color: white;
+    display: flex;
+    margin-left: 40px;
+}
+
+.n3 {
+    color: white;
+    display: flex;
+    margin-left: 70px;
+}
+
+.n4 {
+    color: white;
+    display: flex;
+    margin-left: 80px;
+}
+
+
+/* PREÇOS */
+
+.preços {
+    justify-content: space-around;
+    color: white;
+    display: flex;
+}
+
+
+/* BOTÃO MOSTRAR MAIS */
+
+button {
+    border-radius: 40px;
+    height: 65px;
+    width: 300px;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    margin-top: 50px;
+    background-color: #960100;
+    color: white;
+}
+
+.button {
+    background-color: #960100;
+}
+
+a {
+    text-decoration: none;
+}

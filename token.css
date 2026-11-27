@@ -1,0 +1,67 @@
+*{
+    padding:0;
+    box-sizing: 0;
+}
+.logo{
+    margin-right: 15px;
+}
+form{
+     display: flex;
+    flex-direction: column;
+    margin-top: 10px;
+    margin-left: 590px;
+}
+input{
+     width: 200px;
+    margin-top: 20px;
+    border: 60px;
+    border-radius: 15px;
+    background-color: rgb(239, 236, 236);
+}
+.Token{
+    font-size: 50px;
+    margin-top: 40px;
+    margin-left: 100px;
+    color: white;
+}
+.token2{
+      width: 300px;
+    text-decoration: none;
+    font-size: 14px;
+    padding: 16px;
+    margin-top: 75px;
+}
+.bott{
+    border-radius: 100px;
+    margin-top: 70px;
+    margin-left: 105px;
+    padding: 10px;
+    font-size: 15px;
+    background-color: rgb(255, 255, 255);
+    width: 125px;
+}
+.bott:hover{
+    color: white;
+    background-color: #6E0200;
+}
+body{
+    background-image: url(imagens/Design\ sem\ nome\ \(1\).png);
+    background-size: cover;
+    height: max-content
+}
+.material-symbols-outlined {
+    width: 60px;
+    margin-left: 25px;
+    margin-top: 10px;
+    color: white;
+  font-variation-settings:
+  'FILL' 0,
+  'wght' 400,
+  'GRAD' 0,
+  'opsz' 24,
+}
+input::placeholder{
+    color: black;
+}
+
+

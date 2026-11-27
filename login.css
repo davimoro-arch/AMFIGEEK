@@ -1,0 +1,131 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: 0;
+}
+.logo{
+    margin-right: 15px;
+}
+form{
+display: flex;
+    flex-direction: column;
+margin-top: 30px;
+align-items: center;
+}
+
+    .entrar{
+        border: 1px solid #243A5F;
+        background-color: #243A5F;
+        padding: 10px;
+        border-radius: 5px;
+        margin-top: 10px;
+    }
+    a{
+        color: #ffffff;
+        text-decoration: none;
+    }
+
+input{
+    width: 200px;
+    margin-top: 30px;
+    border: 60px;
+    border-radius: 15px;
+    background-color: white;
+}
+.Login{
+    font-size: 50px;
+    margin-bottom: 10px;
+    
+    color: white;
+}
+.Email{
+     width: 300px;
+    text-decoration: none;
+    font-size: 14px;
+    padding: 16px;
+
+
+}
+.Senha{
+     width: 300px;
+    text-decoration: none;
+    font-size: 14px;
+    padding: 16px;
+}
+body{
+    background-image: url(imagens/Design\ sem\ nome\ \(1\).png);
+    background-size: cover;
+    height: max-content
+    
+}
+.mg{
+    display: flex;
+}
+.Cadastra-se{
+    margin-left: 10px;
+    text-decoration: none;
+    color: whitesmoke;
+}
+.Esquecisenha{
+    margin-left: 115px;
+    text-decoration: none;
+    color: white;
+}
+.microsoft{
+   text-decoration: none;
+}
+.logomm{
+     height: 24px;
+    width: auto;
+    display: block;
+}
+.mm{
+     font-size: 15px;
+display: flex;
+align-items: center;
+gap: 10px;
+margin-top: 11px;
+border: solid #243A5F;
+background-color: #243A5F;
+color: white;
+border-radius: 5px;
+width: 170px;
+}
+.google{
+    text-decoration: none;
+}
+.gg{
+      font-size: 15px;
+display: flex;
+align-items: center;
+gap: 10px;
+margin-top: 10px;
+border:  solid rgb(0, 0, 0);
+background-color: white;
+color: black;
+border-radius: 5px;
+width: 170px;
+padding: 3px;
+margin-left: 10px;
+}
+.logogg{
+    height: 21px;
+    width: auto;
+    display: block;
+}
+input::placeholder{
+    color: black;
+}
+.bott{
+     border-radius: 100px;
+    margin-top: 30px;
+    padding: 10px;
+    font-size: 15px;
+    background-color: #ffffff;
+    margin-right: 8px;
+    width: 125px;
+}
+.bott:hover{
+    color: white;
+    background-color: #6E0200;
+}
